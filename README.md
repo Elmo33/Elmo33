@@ -21,7 +21,7 @@ Spotify Wrapped 2026 gave people an anonymous Audio Twin and no way to say hi. I
 - **How I built it.** [Claude](https://claude.ai) wrote most of the code. I designed the product, directed and reviewed the work, documented the [privacy rules for AI agents](https://github.com/Elmo33/audio-twin/blob/main/AGENTS.md), and ran it in production with help from [four contributors](https://github.com/Elmo33/audio-twin#contributors).
 
 Next.js 16 · PostgreSQL + PostGIS · Vercel + Neon  
-[Live site](https://www.audiotwinapp.com) · In maintenance mode
+[Live site](https://www.audiotwinapp.com)
 
 ### [AWS-Cleanup](https://github.com/Elmo33/AWS-Cleanup)
 
