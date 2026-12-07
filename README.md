@@ -20,8 +20,6 @@ Spotify Wrapped 2026 gave people an anonymous Audio Twin and no way to say hi. I
 - **Privacy.** People could make a card without an account or password. Each card kept the version of the privacy policy its owner agreed to, so later policy changes didn't expand how I could use their data.
 - **How I built it.** [Claude](https://claude.ai) wrote most of the code. I designed the product, directed and reviewed the work, documented the [privacy rules for AI agents](https://github.com/Elmo33/audio-twin/blob/main/AGENTS.md), and ran it in production with help from [four contributors](https://github.com/Elmo33/audio-twin#contributors).
 
-<img src="https://raw.githubusercontent.com/Elmo33/audio-twin/main/docs/home.png" width="180" alt="Audio Twin home page"> <img src="https://raw.githubusercontent.com/Elmo33/audio-twin/main/docs/match.png" width="180" alt="Audio Twin match page">
-
 Next.js 16 · PostgreSQL + PostGIS · Vercel + Neon  
 [Live site](https://www.audiotwinapp.com) · In maintenance mode
 
