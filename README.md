@@ -23,10 +23,6 @@ Spotify Wrapped 2026 gave people an anonymous Audio Twin and no way to say hi. I
 Next.js 16 · PostgreSQL + PostGIS · Vercel + Neon  
 [Live site](https://www.audiotwinapp.com)
 
-### [AWS-Cleanup](https://github.com/Elmo33/AWS-Cleanup)
-
-A Python tool that finds and cleans up AWS resources tied to a VPC or EC2 instance.
-
 ---
 
 **Tools I use** · TypeScript · Python · Next.js · PostgreSQL · AWS
